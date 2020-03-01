@@ -1,8 +1,8 @@
 # Resources #
 
-* Moodle we be used mainly for announcements and for grade publishing.
+* Moodle will be used mainly for announcements and for grade publishing.
 
-* See the calendar for the resources recommended for each week.
+* See the [classes outline](https://github.com/isel-leic-daw/1920v-public) for the resources recommended for each week.
 
 * Book: [Designing Evolvable Web APIs with ASP.NET](http://shop.oreilly.com/product/0636920026617.do)
   * Freely available at [https://learning.oreilly.com/library/view/designing-evolvable-web/9781449337919/](https://learning.oreilly.com/library/view/designing-evolvable-web/9781449337919/).
