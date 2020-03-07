@@ -4,7 +4,7 @@ Calendar
 
 [Resources](resources)
 
-Project - phase 1
+[Project - phase 1](phase-1)
 
 Project - phase 2
 
