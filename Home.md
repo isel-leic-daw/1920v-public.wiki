@@ -13,3 +13,5 @@ Project - phase 3
 [Groups - LI61D](groups-li61d)
 
 [Groups - LI61N](groups-li61n)
+
+[E-learning guide](e-learning-guide)
