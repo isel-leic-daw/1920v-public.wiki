@@ -14,3 +14,4 @@
 *  S1920V-LI61D-G08: 45239 DABarreiro; 45232 vitorinojp; 45218 RXLU5x
 *  S1920V-LI61D-G13: 44878 ROCKEIRO67; 44772 guiufernandes1234567; 45367 josecoelh
 *  S1920V-LI61D-G01: 44854 LongJohnny; 45372 Alex-Pena-Ok
+*  S1920V-LI61D-G02: 44785 AriValente; 44800 AlexVenancio; 44837 RicardoSilvaRCS
