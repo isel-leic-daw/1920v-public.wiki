@@ -7,3 +7,4 @@
 ## Groups
 *  S1920V-LI61D-G05: 44781 MargaridaNunes; 44815 RuiPacas; 44820 RodrasSilva
 *  S1920V-LI61D-G12: 44775 carolina-santoss; 44783 tmduarte98; 44813 francisco-fialho
+*  S1920V-LI61D-G15: 44825 Pexers; 44801 migcruz99; 44802 a44802isel
