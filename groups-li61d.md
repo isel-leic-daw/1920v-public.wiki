@@ -16,3 +16,4 @@
 *  S1920V-LI61D-G01: 44854 LongJohnny; 45372 Alex-Pena-Ok
 *  S1920V-LI61D-G02: 44785 AriValente; 44800 AlexVenancio; 44837 RicardoSilvaRCS
 *  S1920V-LI61D-G04: 44797 joao-pereira5 44788 JorgePBrown
+*  S1920V-LI61D-G04: 43517 JoanaS5; 43582 SimaoMata; 43616 FFreitas997
