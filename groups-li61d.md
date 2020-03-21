@@ -11,3 +11,4 @@
 *  S1920V-LI61D-G07: 44017 inesboavida; 42149 MiguelA97; 43532 geduardocunha
 *  S1920V-LI61D-G20: 43553 luisb239; 43520 gfgp; 44015 PedroTereso
 *  S1920V-LI61D-G03: 44774 DSantos44774; 44777 G-Nobre
+*  S1920V-LI61D-G08: 45239 DABarreiro; 45232 vitorinojp; 45218 RXLU5x
