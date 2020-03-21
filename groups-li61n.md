@@ -8,6 +8,6 @@
 
 * S1920V-LI61N-G01: 38242 cybervitor 39146 a39146 39260 Baltas93
 * S1920V-LI61N-G02: 44584 BelixPT 44590 andre2017isel
-* S1920V LI61N G08: 43593 WilsonRCosta 43387 DavidSobral 43755 LuisGuerraa
+* S1920V-LI61N-G08: 43593 WilsonRCosta 43387 DavidSobral 43755 LuisGuerraa
 * S1920V-LI61N-G11: 43518 DiogoAndreBotas 43591 leomartins1999
 * S1920V-LI61N-G19: 43599 Goncalongt 44021 nunogoms 42931 Hugornda
