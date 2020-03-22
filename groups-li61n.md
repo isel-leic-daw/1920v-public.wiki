@@ -12,3 +12,4 @@
 * S1920V-LI61N-G11: 43518 DiogoAndreBotas 43591 leomartins1999
 * S1920V-LI61N-G19: 43599 Goncalongt 44021 nunogoms 42931 Hugornda
 * S1920V-LI61N-G22: 43558 Filipe3xF 44026 Costandre9293
+* S1920V-LI61N-G07: 39642 ginquelM-G
