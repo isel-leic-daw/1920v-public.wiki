@@ -1,1 +1,0 @@
-* S1920V-LI61N-G07: 39642 ginquelM-G
