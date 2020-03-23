@@ -14,4 +14,4 @@
 * S1920V-LI61N-G22: 43558 Filipe3xF 44026 Costandre9293 VLBS 43501
 * S1920V-LI61N-G07: 39642 ginquelM-G
 * S1920V-LI61N-G06: 33685 gordett 40912 GabrielManteigas 38829 fabio-martin
-* S1920V-LI61N-G12: 44598 aquintelaoliveira; 44847 joaoesantos; 44823 mogarrio
+* S1920V-LI61N-G12: 44598 aquintelaoliveira 44847 joaoesantos 44823 mogarrio
