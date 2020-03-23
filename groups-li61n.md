@@ -11,6 +11,6 @@
 * S1920V-LI61N-G08: 43593 WilsonRCosta 43387 DavidSobral 43755 LuisGuerraa
 * S1920V-LI61N-G11: 43518 DiogoAndreBotas 43591 leomartins1999
 * S1920V-LI61N-G19: 43599 Goncalongt 44021 nunogoms 42931 Hugornda
-* S1920V-LI61N-G22: 43558 Filipe3xF 44026 Costandre9293
+* S1920V-LI61N-G22: 43558 Filipe3xF 44026 Costandre9293 VLBS 43501
 * S1920V-LI61N-G07: 39642 ginquelM-G
 * S1920V-LI61N-G06: 33685 gordett 40912 GabrielManteigas 38829 fabio-martin
