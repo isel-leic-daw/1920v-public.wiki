@@ -19,3 +19,4 @@
 * S1920V-LI61N-G04: 42176 rubencafe 42175 JorgeMartins371
 * S1920V-LI61N-G03: 41394 jonatsh 41475 angeloLiborio
 * S1920V-LI61N-G05: 39329 parreirinha 36891 hugocarv
+* S1920V-LI61N-G15: 41424 luisfdias201 41465 caldeiradas
