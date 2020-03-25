@@ -1,1 +1,0 @@
-  S1920V-LI61N-G03: 43854 sanaconte
