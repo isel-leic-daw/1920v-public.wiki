@@ -16,7 +16,7 @@
 * S1920V-LI61N-G07: 39642 ginquelM-G 43529 RicardoSantos97
 * S1920V-LI61N-G06: 33685 gordett 40912 GabrielManteigas 38829 fabio-martin
 * S1920V-LI61N-G12: 44598 aquintelaoliveira 44847 joaoesantos 44823 mogarrio
-* S1920V-LI61N-G04: 42176 rubencafe 42175 JorgeMartins371
+* S1920V-LI61N-G04: 42176 rubencafe 42175 JorgeMartins371 42199 JosuePatatas
 * S1920V-LI61N-G03: 41394 jonatsh 41475 angeloLiborio
 * S1920V-LI61N-G05: 39329 parreirinha 36891 hugocarv
 * S1920V-LI61N-G15: 41424 luisfdias201 41465 Caldeiradas
