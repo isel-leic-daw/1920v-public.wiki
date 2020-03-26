@@ -21,3 +21,4 @@
 * S1920V-LI61N-G05: 39329 parreirinha 36891 hugocarv
 * S1920V-LI61N-G15: 41424 luisfdias201 41465 Caldeiradas
 * S1920V-LI61N-G10: 33643 elcarval
+* S1920V-LI61N-G13: 42206 pedrokase 43566 davidalb97
