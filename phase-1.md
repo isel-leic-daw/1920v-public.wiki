@@ -50,5 +50,5 @@ A comment cannot be added to an archived issue.
 
 * The evaluation focus will be on the HTTP API documentation and implementation.
  
-* Phase 1 must be delivery until April 20, via the creation of a `0.1.0` tag on the group's GitHub repository.
+* Phase 1 must be delivery until ~April 20~ April 27, via the creation of a `0.1.0` tag on the group's GitHub repository.
  
