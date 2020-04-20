@@ -6,7 +6,7 @@ Calendar
 
 [Project - phase 1](phase-1)
 
-Project - phase 2
+[Project - phase 2](phase-2)
 
 Project - phase 3
 
