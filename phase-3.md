@@ -24,7 +24,7 @@ Students may also only implement the first goal of phase 3 (user authentication 
 
 ## Delivery
 
-* This third and last phase must be delivery until July 5 (end of week 16+2), via the creation of a `1.0.0` tag on the GitHub repository and also by having the complete system deployed on GCP.
+* This third and last phase must be delivery until *July 5 (end of week 16+2)*, via the creation of a `1.0.0` tag on the GitHub repository and also by having the complete system deployed on GCP. Project evaluations will start on July 6.
 
 * The GitHub repository must include:
   * Documentation on how to access the application.
