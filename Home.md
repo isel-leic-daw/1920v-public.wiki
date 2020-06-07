@@ -8,7 +8,7 @@ Calendar
 
 [Project - phase 2](phase-2)
 
-Project - phase 3
+[Project - phase 3](phase-3)
 
 [Groups - LI61D](groups-li61d)
 
