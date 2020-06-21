@@ -1,6 +1,13 @@
 # Final evaluation calendar ("discussões") - LI61N (P. Felix) #
 
-Notes:
+Evaluation guidelines (please read carefully):
+
+- Each student:
+  - Must be able to share the desktop and have the webcam on.
+  - Must have a clean clone of the delivered project.
+  - Must have the IDE (or IDEs) opened on that clone.
+  - Must be able to change, build, and start any of the projects components.
+  - Must be able to clearly describe her/his contributions for the project.
 
 - Evaluation start may be delayed up to 30 minutes, depending on previous evaluations.
 
