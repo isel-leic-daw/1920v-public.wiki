@@ -15,3 +15,5 @@ Calendar
 [Groups - LI61N](groups-li61n)
 
 [E-learning guide](e-learning-guide)
+
+[Final evaluation calendar ("discussões") - LI61N](evaluations-li61n)
