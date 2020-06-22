@@ -32,7 +32,7 @@ Evaluation guidelines (please read carefully):
 
 * 14:00-15:30 - available, edit with group number.
 * 15:30-17:00 - G14.
-* 18:30-20:00 - available, edit with group number.
+* 18:30-20:00 - G04
 * 20:00-21:30 - G02
 
 ## Friday (July 17)
