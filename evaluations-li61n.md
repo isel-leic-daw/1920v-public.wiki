@@ -37,7 +37,7 @@ Evaluation guidelines (please read carefully):
 
 ## Friday (July 17)
 
-* 18:30-20:00 - available, edit with group number.
+* 18:30-20:00 - G03
 * 20:00-21:30 - available, edit with group number.
 
 ## Saturday (July 18)
