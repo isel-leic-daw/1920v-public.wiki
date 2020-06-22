@@ -8,7 +8,7 @@ Evaluation guidelines (please read carefully):
   - Must have the IDE (or IDEs) opened on that clone.
   - Must be able to change, build, and start any of the projects components.
   - Must be able to clearly describe her/his contributions for the project.
-
+- The evaluation will start with a 10 minute presentation by the group, describing: the implemented functionality and the list of the main technical achievements (whose details will be discussed during the evaluation).
 - Evaluation start may be delayed up to 30 minutes, depending on previous evaluations.
 
 ## Thursday (July 9)
