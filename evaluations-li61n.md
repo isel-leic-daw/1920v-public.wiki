@@ -26,10 +26,10 @@ Evaluation guidelines (please read carefully):
 
 * 09:30-11:00 - available, edit with group number.
 * 11:00-12:30 - available, edit with group number.
-* 14:00-15:30 - G06
+* 14:00-15:30 - available, edit with group number.
 ## Thursday (July 16)
 
-* 14:00-15:30 - available, edit with group number.
+* 14:00-15:30 - G06
 * 15:30-17:00 - G14.
 * 18:30-20:00 - G04
 * 20:00-21:30 - G02
