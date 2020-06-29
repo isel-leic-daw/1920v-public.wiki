@@ -25,7 +25,7 @@ Evaluation guidelines (please read carefully):
 ## Saturday (July 11)
 
 * 09:30-11:00 - available, edit with group number.
-* 11:00-12:30 - available, edit with group number.
+* 11:00-12:30 - G11
 * 14:00-15:30 - G16
 ## Thursday (July 16)
 
