@@ -28,7 +28,7 @@ Evaluation guidelines (please read carefully):
 ## Wednesday (July 22)
 
 * 10:00-11:30 - G05
-* 11:30-13:00 - available, edit with group number.
+* 11:30-13:00 - G12
 * 14:30-16:00 - available, edit with group number.
 * 16:00-17:30 - available, edit with group number.
 
