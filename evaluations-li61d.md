@@ -13,7 +13,7 @@ Evaluation guidelines (please read carefully):
 
 ## Wednesday (July 8)
 
-* 10:00-11:30 - available, edit with group number.
+* 10:00-11:30 - Group 6.
 * 11:30-13:00 - available, edit with group number.
 * 14:30-16:00 - available, edit with group number.
 * 16:00-17:30 - available, edit with group number.
