@@ -16,7 +16,7 @@ Evaluation guidelines (please read carefully):
 * 10:00-11:30 - available, edit with group number.
 * 11:30-13:00 - available, edit with group number.
 * 14:30-16:00 - available, edit with group number.
-* 16:00-17:30 - available, edit with group number.
+* 16:00-17:30 - G09
 
 ## Wednesday (July 15)
 
