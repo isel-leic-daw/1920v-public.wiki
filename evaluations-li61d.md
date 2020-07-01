@@ -43,5 +43,5 @@ Evaluation guidelines (please read carefully):
 
 * 10:00-11:30 - available, edit with group number.
 * 11:30-13:00 - G15
-* 14:30-16:00 - available, edit with group number.
+* 14:30-16:00 - G10
 * 16:00-17:30 - available, edit with group number.
