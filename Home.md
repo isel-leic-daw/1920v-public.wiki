@@ -16,4 +16,6 @@ Calendar
 
 [E-learning guide](e-learning-guide)
 
+[Final evaluation calendar ("discussões") - LI61D](evaluations-li61d)
+
 [Final evaluation calendar ("discussões") - LI61N](evaluations-li61n)
