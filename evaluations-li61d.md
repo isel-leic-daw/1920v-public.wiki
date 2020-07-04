@@ -32,7 +32,7 @@ Evaluation guidelines (please read carefully):
 
 * 10:00-11:30 - G05
 * 11:30-13:00 - G12
-* 14:30-16:00 - G11
+* 14:30-16:00 - G11 LI61N
 * 16:00-17:30 - G20
 
 ## Wednesday (July 29)
