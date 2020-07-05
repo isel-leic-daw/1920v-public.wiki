@@ -23,10 +23,10 @@ Evaluation guidelines (please read carefully):
 
 ## Wednesday (July 15)
 
-* 10:00-11:30 - Group 6.
+* 10:00-11:30 - G02
 * 11:30-13:00 - G16
-* 14:30-16:00 - G01.
-* 16:00-17:30 - G02
+* 14:30-16:00 - G01
+* 16:00-17:30 - G06
 
 ## Wednesday (July 22)
 
