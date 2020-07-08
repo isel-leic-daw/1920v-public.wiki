@@ -44,7 +44,7 @@ Evaluation guidelines (please read carefully):
 
 ## Thursday (July 30)
 
-* 10:00-11:30 - available, edit with group number.
+* 10:00-11:30 - G07
 * 11:30-13:00 - G15
 * 14:30-16:00 - G10
 * 16:00-17:30 - available, edit with group number.
