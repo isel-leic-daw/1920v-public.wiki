@@ -13,7 +13,7 @@ Evaluation guidelines (please read carefully):
 
 ## Thursday (July 9)
 
-* 20:00-21:30 - G1
+* 20:00-21:30 - available, edit with your group number;
 
 ## Friday (July 10)
 
@@ -22,11 +22,13 @@ Evaluation guidelines (please read carefully):
 
 ## Saturday (July 11)
 
+* 09:30-11:00 - available, edit with your group number;
 * 11:00-12:30 - G11
 * 14:00-15:30 - G16
 
 ## Thursday (July 16)
 
+* 11:00-12:30 - available, edit with your group number;
 * 14:00-15:30 - G06
 * 15:30-17:00 - G14.
 * 18:30-20:00 - G04
@@ -39,5 +41,6 @@ Evaluation guidelines (please read carefully):
 
 ## Saturday (July 18)
 
+* 09:30-11:00 - available, edit with your group number;
 * 11:00-12:30 - G07
 * 14:00-15:30 - G15
