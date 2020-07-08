@@ -13,12 +13,10 @@ Evaluation guidelines (please read carefully):
 
 ## Wednesday (July 8)
 
-* 14:30-16:00 - G07.
 * 16:00-17:30 - G09
 
 ## Thursday (July 9)
 
-* 10:00-11:30 - available, edit with group number.
 * 11:30-13:00 - G14.
 
 ## Wednesday (July 15)
