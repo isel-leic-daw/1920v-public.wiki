@@ -41,6 +41,6 @@ Evaluation guidelines (please read carefully):
 
 ## Saturday (July 18)
 
-* 09:30-11:00 - available, edit with your group number;
+* 09:30-11:00 - G01
 * 11:00-12:30 - G07
 * 14:00-15:30 - G15
