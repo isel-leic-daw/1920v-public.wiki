@@ -19,12 +19,15 @@ Evaluation guidelines (please read carefully):
 
 * 11:30-13:00 - G14.
 
-## Wednesday (July 15)
+## ~~Wednesday (July 15)~~
 
+* ~~10:00-11:30 - G02~~
+* ~~11:30-13:00 - G16~~
+* ~~14:30-16:00 - G01~~
+* ~~16:00-17:30 - G06~~
+
+## Tuesday (July 21)
 * 10:00-11:30 - G02
-* 11:30-13:00 - G16
-* 14:30-16:00 - G01
-* 16:00-17:30 - G06
 
 ## Wednesday (July 22)
 
@@ -32,6 +35,12 @@ Evaluation guidelines (please read carefully):
 * 11:30-13:00 - G12
 * 14:30-16:00 - G11 LI61N
 * 16:00-17:30 - G20
+
+## Thursday (July 23)
+
+* 11:30-13:00 - G16 (tentative)
+* 14:30-16:00 - G01 (tentative)
+* 16:00-17:30 - G06 (tentative)
 
 ## Wednesday (July 29)
 
