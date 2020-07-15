@@ -40,7 +40,7 @@ Evaluation guidelines (please read carefully):
 
 * 11:30-13:00 - G16 (tentative)
 * 14:30-16:00 - G01 (tentative)
-* 16:00-17:30 - G06 (tentative)
+* 16:00-17:30 - G06
 
 ## Wednesday (July 29)
 
