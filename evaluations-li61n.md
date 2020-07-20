@@ -1,3 +1,16 @@
+# Individual evaluations
+
+## Wednesday (July 22)
+
+- 18:00 - 19:00 - available, edit with your student number.
+- 19:00 - 20:00 - available, edit with your student number. 
+
+## Thursday (July 23)
+
+- 17:00 - 18:00 - available, edit with your student number.
+- 18:00 - 19:00 - available, edit with your student number.
+- 19:00 - 20:00 - available, edit with your student number.
+
 # Final evaluation calendar ("discussões") - LI61N (P. Felix) #
 
 Evaluation guidelines (please read carefully):
