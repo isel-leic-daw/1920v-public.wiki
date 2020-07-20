@@ -2,7 +2,7 @@
 
 ## Wednesday (July 22)
 
-- 18:00 - 19:00 - available, edit with your student number.
+- 18:00 - 19:00 - 42175
 - 19:00 - 20:00 - available, edit with your student number. 
 
 ## Thursday (July 23)
