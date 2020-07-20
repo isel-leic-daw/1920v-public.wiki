@@ -9,7 +9,7 @@
 
 - 17:00 - 18:00 - available, edit with your student number.
 - 18:00 - 19:00 - available, edit with your student number.
-- 19:00 - 20:00 - available, edit with your student number.
+- 19:00 - 20:00 - 39260.
 
 # Final evaluation calendar ("discussões") - LI61N (P. Felix) #
 
