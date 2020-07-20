@@ -7,7 +7,7 @@
 
 ## Thursday (July 23)
 
-- 17:00 - 18:00 - available, edit with your student number.
+- 17:00 - 18:00 - 43755
 - 18:00 - 19:00 - available, edit with your student number.
 - 19:00 - 20:00 - 39260.
 
