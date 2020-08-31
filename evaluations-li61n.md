@@ -7,7 +7,7 @@
 
 ## Wednesday (September 9)
 
-- 18:30 - 20:00 - available, edit with student number and group number.
+- 18:30 - 20:00 - 42175-G11
 - 20:00 - 21:30 - available, edit with student number and group number.
 
 ## Thursday (September 10)
