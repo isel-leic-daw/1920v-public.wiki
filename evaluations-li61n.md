@@ -1,3 +1,22 @@
+# Calendar for "Época de Recurso", individual evaluations - LI61N (P. Felix) #
+
+## Tuesday (September 8)
+
+- 18:30 - 20:00 - available, edit with student number and group number.
+- 20:00 - 21:30 - available, edit with student number and group number.
+
+## Wednesday (September 9)
+
+- 18:30 - 20:00 - available, edit with student number and group number.
+- 20:00 - 21:30 - available, edit with student number and group number.
+
+## Thursday (September 10)
+
+- 15:30 - 17:00 - available, edit with student number and group number.
+- 17:00 - 18:30 - available, edit with student number and group number.
+- 18:30 - 20:00 - available, edit with student number and group number.
+- 20:00 - 21:30 - available, edit with student number and group number.
+
 # Individual evaluations
 
 ## Wednesday (July 22)
