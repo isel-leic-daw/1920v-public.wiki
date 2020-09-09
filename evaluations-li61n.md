@@ -7,7 +7,7 @@
 
 ## Wednesday (September 9)
 
-- 18:30 - 20:00 - 42175-G11
+- ~18:30 - 20:00 - 42175-G11~
 
 ## Thursday (September 10)
 
