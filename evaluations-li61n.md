@@ -11,9 +11,12 @@
 
 ## Thursday (September 10)
 
-- 15:30 - 17:00 - 33643-G15
+~- 15:30 - 17:00 - 33643-G15~
+
 ~- 17:00 - 18:30 - available, edit with student number and group number.~
+
 ~- 18:30 - 20:00 - available, edit with student number and group number.~
+
 - 20:00 - 21:30 - 41932-G06
 
 # Individual evaluations
