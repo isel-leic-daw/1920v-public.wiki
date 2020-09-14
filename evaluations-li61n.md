@@ -1,6 +1,6 @@
 # Calendar for "Época Especial", individual evaluations - LI61N (P. Felix) #
 
-Os alunos que pretendem realizar época especial devem-se inscrever nessa prova até 18 de outubro.
+Os alunos que pretendem realizar época especial devem-se inscrever nessa prova até 18 de outubro, nos *serviços académicos*.
 
 ## Tuesday (September 22)
 
