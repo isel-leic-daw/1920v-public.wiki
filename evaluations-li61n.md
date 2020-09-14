@@ -1,10 +1,6 @@
 # Calendar for "Época Especial", individual evaluations - LI61N (P. Felix) #
 
-## Tuesday (September 15)
-
-- 17:00 - 18:30 - available, edit with student number and group number.
-- 18:30 - 20:00 - available, edit with student number and group number.
-- 20:00 - 21:30 - available, edit with student number and group number.
+Os alunos que pretendem realizar época especial devem-se inscrever nessa prova até 18 de outubro.
 
 ## Tuesday (September 22)
 
