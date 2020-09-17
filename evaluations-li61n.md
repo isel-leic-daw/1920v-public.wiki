@@ -11,7 +11,7 @@ Os alunos que pretendem realizar época especial devem-se inscrever nessa prova 
 ## Wednesday (September 23)
 
 - 17:00 - 18:30 - available, edit with student number and group number.
-- 18:30 - 20:00 - available, edit with student number and group number.
+- 18:30 - 20:00 - 46905
 - 20:00 - 21:30 - 44026
 
 
