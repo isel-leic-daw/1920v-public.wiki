@@ -4,14 +4,14 @@ Os alunos que pretendem realizar época especial devem-se inscrever nessa prova 
 
 ## Tuesday (September 22)
 
-- 17:00 - 18:30 - available, edit with student number and group number.
-- 18:30 - 20:00 - available, edit with student number and group number.
-- 20:00 - 21:30 - available, edit with student number and group number.
+- ~17:00 - 18:30 - available, edit with student number and group number.~
+- ~18:30 - 20:00 - available, edit with student number and group number.~
+- ~20:00 - 21:30 - available, edit with student number and group number.~
 
 ## Wednesday (September 23)
 
-- 17:00 - 18:30 - available, edit with student number and group number.
-- 18:30 - 20:00 - available, edit with student number and group number.
+- ~17:00 - 18:30 - available, edit with student number and group number.~
+- ~18:30 - 20:00 - available, edit with student number and group number.~
 - 20:00 - 21:30 - 44026
 
 ## Thursday (September 24)
